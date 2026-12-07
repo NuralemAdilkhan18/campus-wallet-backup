@@ -1,0 +1,8 @@
+Mon Dec  7 23:10:06 QST 2026
+originals/CWFB-s23069778-RUN01/edbd60d3-c8bb-4231-965d-9ca59ada2cd2/sample.txt
+
+aws: [ERROR]: An error occurred (404) when calling the HeadObject operation: Not Found
+af13ee4411dac5f7798af251a09400b48577e8a67ad72e90adae7fde95f264e9 *sample.txt
+af13ee4411dac5f7798af251a09400b48577e8a67ad72e90adae7fde95f264e9 *backup-copy.txt
+af13ee4411dac5f7798af251a09400b48577e8a67ad72e90adae7fde95f264e9 *restored-copy.txt
+RESTORE TEST PASSED
