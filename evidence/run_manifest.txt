@@ -1,0 +1,14 @@
+Student name / student ID:    Nuralem Adilkhan / s23069778
+RUN_ID:                       CWFB-s23069778-RUN01
+Git repository:               https://github.com/NuralemAdilkhan18/campus-wallet-backup
+Final commit hash:            1ebe9f7
+Endterm tag:                  endterm-pre-defense
+Host machine (OS, CPU, RAM):  Microsoft Windows 10 Pro (10.0.19045), AMD Ryzen 5 5600H with Radeon Graphics, 15.3 GB RAM
+Docker / Docker Compose version: Docker 29.7.2 / Docker Compose 5.5.1
+MinIO endpoint (local run: http://localhost:9000): http://localhost:9000
+S3 bucket name (mask the middle if required): cwfb-s23069778-files
+Integration test result:      1 passed (test_upload_backup_loss_and_restore)
+Worker-recovery test result:  not applicable (final project)
+DB-node failure test result:  not applicable (final project)
+Load-test result summary:     not applicable (final project)
+Known limitations:            Single-node YugabyteDB and single MinIO instance running locally on Docker Desktop; single backup worker without multi-worker failover testing in this checkpoint.
