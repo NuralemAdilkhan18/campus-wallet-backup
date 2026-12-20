@@ -1,14 +1,19 @@
 Student name / student ID:    Nuralem Adilkhan / s23069778
 RUN_ID:                       CWFB-s23069778-RUN01
 Git repository:               https://github.com/NuralemAdilkhan18/campus-wallet-backup
-Final commit hash:            1ebe9f7
+Final commit hash:            ed86c7727e45211744e2fce6fe1afedaf89d8dae (tag final-release)
 Endterm tag:                  endterm-pre-defense
-Host machine (OS, CPU, RAM):  Microsoft Windows 10 Pro (10.0.19045), AMD Ryzen 5 5600H with Radeon Graphics, 15.3 GB RAM
-Docker / Docker Compose version: Docker 29.7.2 / Docker Compose 5.5.1
+Host machine (OS, CPU, RAM):  Microsoft Windows 10 Pro, AMD Ryzen 5 5600H with Radeon Graphics, 15.3 GB RAM (Docker: 12 CPUs, ~9.7 GB RAM allocated)
+Docker / Docker Compose version: Docker Engine 29.10.2 / Docker Compose v5.8.1
 MinIO endpoint (local run: http://localhost:9000): http://localhost:9000
 S3 bucket name (mask the middle if required): cwfb-s23069778-files
-Integration test result:      1 passed (test_upload_backup_loss_and_restore)
-Worker-recovery test result:  not applicable (final project)
-DB-node failure test result:  not applicable (final project)
-Load-test result summary:     not applicable (final project)
-Known limitations:            Single-node YugabyteDB and single MinIO instance running locally on Docker Desktop; single backup worker without multi-worker failover testing in this checkpoint.
+Test start/end time with timezone: 2026-12-20 19:48:13 +0500 to 2026-12-20 20:38:16 +0500
+Integration test result:      6 passed (tests/test_integration.py; 0 failed, 2 warnings in 6.06s)
+Worker-recovery test result:  kill: recovered by worker-1, attempts=2, VERIFIED/BACKED_UP (20:08:13 +0500); pause: recovered by worker-2, attempts=2, VERIFIED/BACKED_UP (20:09:16 +0500)
+DB-node failure test result:  1-node down (yb2): HTTP 201: 32, HTTP 000: 1, slowest 10.00s (3 alive after recovery); 2-node down (yb2+yb3): 179/179 HTTP 201, slowest 9.51s (blocked until quorum returned), 179 committed in DB
+Load-test result summary:     c=1: 4.54 req/s, median 217.67 ms, p95 241.5 ms, 0 errors; c=5: 11.81 req/s, median 339.27 ms, p95 1043.88 ms, 0 errors; c=10: 12.96 req/s, median 643.64 ms, p95 1242.91 ms, 0 errors (50 transfers of 1.00 each)
+Known limitations:            single Docker host; MinIO and YugabyteDB do not commit atomically; original and backup on one MinIO volume
+Local deployment record:
+Docker Compose project name:  campus-wallet-backup
+Deployment smoke-test results (health, transfer, restore): 7/7 services running from /c/deploy/campus-wallet-backup (tag final-release); /health ok (CWFB-s23069778-RUN01); B2 transfer readable (RECEIPT_READY); pytest 6 passed
+Redeploy result (data survived the restart): 13 accounts, total_balance 8320.00 before and after down/up; downtime 8s (20:35:06 to 20:35:14); B2 transfer & receipt still present (RESTORED, backup_job VERIFIED)

@@ -1,0 +1,9 @@
+final-release: ed86c7727e45211744e2fce6fe1afedaf89d8dae
+Docker Engine 29.10.2
+Docker Compose version v5.8.1
+Docker CPUs=12 Memory=10427703296
+Microsoft Windows 10 Pro
+AMD Ryzen 5 5600H with Radeon Graphics         
+15.3
+NAME                   STATUS              CONFIG FILES
+campus-wallet-backup   running(7)          C:\deploy\campus-wallet-backup\docker-compose.yml
