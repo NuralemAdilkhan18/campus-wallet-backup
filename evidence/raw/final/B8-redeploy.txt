@@ -1,0 +1,95 @@
+before down  20:35:01
+        run_id        | accounts | total_balance 
+----------------------+----------+---------------
+ CWFB-s23069778-RUN01 |       13 |       8320.00
+(1 row)
+
+ Container campus-wallet-backup-yb3-1 Stopping 
+ Container campus-wallet-backup-api-1 Stopping 
+ Container campus-wallet-backup-yb2-1 Stopping 
+ Container campus-wallet-backup-backup-worker-2-1 Stopping 
+ Container campus-wallet-backup-backup-worker-1-1 Stopping 
+ Container campus-wallet-backup-yb2-1 Stopped 
+ Container campus-wallet-backup-yb2-1 Removing 
+ Container campus-wallet-backup-yb2-1 Removed 
+ Container campus-wallet-backup-yb3-1 Stopped 
+ Container campus-wallet-backup-yb3-1 Removing 
+ Container campus-wallet-backup-yb3-1 Removed 
+ Container campus-wallet-backup-api-1 Stopped 
+ Container campus-wallet-backup-api-1 Removing 
+ Container campus-wallet-backup-api-1 Removed 
+ Container campus-wallet-backup-backup-worker-1-1 Stopped 
+ Container campus-wallet-backup-backup-worker-1-1 Removing 
+ Container campus-wallet-backup-backup-worker-1-1 Removed 
+ Container campus-wallet-backup-backup-worker-2-1 Stopped 
+ Container campus-wallet-backup-backup-worker-2-1 Removing 
+ Container campus-wallet-backup-backup-worker-2-1 Removed 
+ Container campus-wallet-backup-yb1-1 Stopping 
+ Container campus-wallet-backup-minio-1 Stopping 
+ Container campus-wallet-backup-minio-1 Stopped 
+ Container campus-wallet-backup-minio-1 Removing 
+ Container campus-wallet-backup-minio-1 Removed 
+ Container campus-wallet-backup-yb1-1 Stopped 
+ Container campus-wallet-backup-yb1-1 Removing 
+ Container campus-wallet-backup-yb1-1 Removed 
+ Network campus-wallet-backup_default Removing 
+ Network campus-wallet-backup_default Removed 
+down done    20:35:06
+ Network campus-wallet-backup_default Creating 
+ Network campus-wallet-backup_default Created 
+ Container campus-wallet-backup-minio-1 Creating 
+ Container campus-wallet-backup-yb2-1 Creating 
+ Container campus-wallet-backup-yb3-1 Creating 
+ Container campus-wallet-backup-yb1-1 Creating 
+ Container campus-wallet-backup-yb1-1 Created 
+ Container campus-wallet-backup-minio-1 Created 
+ Container campus-wallet-backup-backup-worker-1-1 Creating 
+ Container campus-wallet-backup-api-1 Creating 
+ Container campus-wallet-backup-backup-worker-2-1 Creating 
+ Container campus-wallet-backup-yb3-1 Created 
+ Container campus-wallet-backup-yb2-1 Created 
+ Container campus-wallet-backup-backup-worker-2-1 Created 
+ Container campus-wallet-backup-backup-worker-1-1 Created 
+ Container campus-wallet-backup-api-1 Created 
+ Container campus-wallet-backup-yb3-1 Starting 
+ Container campus-wallet-backup-yb2-1 Starting 
+ Container campus-wallet-backup-yb1-1 Starting 
+ Container campus-wallet-backup-minio-1 Starting 
+ Container campus-wallet-backup-yb3-1 Started 
+ Container campus-wallet-backup-yb2-1 Started 
+ Container campus-wallet-backup-yb1-1 Started 
+ Container campus-wallet-backup-minio-1 Started 
+ Container campus-wallet-backup-api-1 Starting 
+ Container campus-wallet-backup-backup-worker-2-1 Starting 
+ Container campus-wallet-backup-backup-worker-1-1 Starting 
+ Container campus-wallet-backup-api-1 Started 
+ Container campus-wallet-backup-backup-worker-2-1 Started 
+ Container campus-wallet-backup-backup-worker-1-1 Started 
+yb1:5433 - no response
+yb1:5433 - no response
+yb1:5433 - accepting connections
+healthy again 20:35:14
+NAME                                     IMAGE                                           COMMAND                  SERVICE           CREATED         STATUS                            PORTS
+campus-wallet-backup-api-1               campus-wallet-backup-api                        "uvicorn app.main:ap…"   api               7 seconds ago   Up 2 seconds (health: starting)   0.0.0.0:8000->8000/tcp, [::]:8000->8000/tcp
+campus-wallet-backup-backup-worker-1-1   campus-wallet-backup-backup-worker-1            "python -m app.worker"   backup-worker-1   7 seconds ago   Up 2 seconds                      8000/tcp
+campus-wallet-backup-backup-worker-2-1   campus-wallet-backup-backup-worker-2            "python -m app.worker"   backup-worker-2   7 seconds ago   Up 2 seconds                      8000/tcp
+campus-wallet-backup-minio-1             coollabsio/minio:RELEASE.2025-10-15T17-29-55Z   "/usr/bin/docker-ent…"   minio             7 seconds ago   Up 6 seconds                      0.0.0.0:9000-9001->9000-9001/tcp, [::]:9000-9001->9000-9001/tcp
+campus-wallet-backup-yb1-1               yugabytedb/yugabyte:2026.1.3.2-b1               "/sbin/tini -- bin/y…"   yb1               7 seconds ago   Up 6 seconds                      0.0.0.0:5433->5433/tcp, [::]:5433->5433/tcp, 0.0.0.0:15433->15433/tcp, [::]:15433->15433/tcp
+campus-wallet-backup-yb2-1               yugabytedb/yugabyte:2026.1.3.2-b1               "/sbin/tini -- bin/y…"   yb2               7 seconds ago   Up 6 seconds                      5433/tcp, 6379/tcp, 7000/tcp, 7100/tcp, 7200/tcp, 9000/tcp, 9042/tcp, 9100/tcp, 10100/tcp, 11000/tcp, 12000/tcp, 18018/tcp
+campus-wallet-backup-yb3-1               yugabytedb/yugabyte:2026.1.3.2-b1               "/sbin/tini -- bin/y…"   yb3               7 seconds ago   Up 7 seconds                      5433/tcp, 6379/tcp, 7000/tcp, 7100/tcp, 7200/tcp, 9000/tcp, 9042/tcp, 9100/tcp, 10100/tcp, 11000/tcp, 12000/tcp, 18018/tcp
+        run_id        | accounts | total_balance 
+----------------------+----------+---------------
+ CWFB-s23069778-RUN01 |       13 |       8320.00
+(1 row)
+
+{"transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","run_id":"CWFB-s23069778-RUN01","idempotency_key":"pay-CWFB-s23069778-RUN01-001","from_account":"e5ebdd11-ca35-4eaf-a67e-323331390f6c","to_account":"d7892604-4d0e-4891-8e1c-96da2e359d2c","amount":"25.00","status":"RECEIPT_READY","receipt":{"file_id":"0539818a-6e70-48f0-b7d3-6cbd6c1a5281","run_id":"CWFB-s23069778-RUN01","owner_name":"wallet-service","original_name":"receipt-af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json","file_kind":"RECEIPT","transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","sha256":"a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581","size_bytes":499,"status":"RESTORED"}}
+{"file":{"file_id":"0539818a-6e70-48f0-b7d3-6cbd6c1a5281","run_id":"CWFB-s23069778-RUN01","owner_name":"wallet-service","original_name":"receipt-af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json","file_kind":"RECEIPT","transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","sha256":"a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581","size_bytes":499,"status":"RESTORED"},"backup_job":{"status":"VERIFIED","worker_id":"worker-2","attempts":1,"last_error":null}}
+backup-worker-2-1  | - host: 'yb3', port: '5433', hostaddr: '172.19.0.2': connection failed: connection to server at "172.19.0.2", port 5433 failed: Connection refused
+backup-worker-2-1  | 	Is the server running on that host and accepting TCP/IP connections?
+backup-worker-2-1  | 2026-12-20 15:35:12,707 INFO starting worker=worker-2 run=CWFB-s23069778-RUN01
+backup-worker-1-1  | - host: 'yb3', port: '5433', hostaddr: '172.19.0.2': connection failed: connection to server at "172.19.0.2", port 5433 failed: Connection refused
+backup-worker-1-1  | 	Is the server running on that host and accepting TCP/IP connections?
+backup-worker-1-1  | 2026-12-20 15:35:12,939 INFO starting worker=worker-1 run=CWFB-s23069778-RUN01
+api-1              | INFO:     172.19.0.1:55292 - "GET /health HTTP/1.1" 200 OK
+api-1              | INFO:     172.19.0.1:55298 - "GET /transfers/af7880c2-bff8-4fe3-a7ff-ac572bd1e37a HTTP/1.1" 200 OK
+api-1              | INFO:     172.19.0.1:55306 - "GET /files/0539818a-6e70-48f0-b7d3-6cbd6c1a5281 HTTP/1.1" 200 OK
