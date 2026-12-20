@@ -1,0 +1,48 @@
+stop yb2+yb3 issued   20:19:49.651
+ Container campus-wallet-backup-yb3-1 Stopping 
+ Container campus-wallet-backup-yb2-1 Stopping 
+ Container campus-wallet-backup-yb2-1 Stopped 
+ Container campus-wallet-backup-yb3-1 Stopped 
+stop yb2+yb3 returned 20:19:50.545
+observed at 20:19:50
+bash: -c: command not found
+ysqlsh exit code: 127
+Master UUID                      	RPC Host/Port        	State    	Role 	Broadcast Host/Port 
+ea427c9a9fc9405095d8003c8c20eace 	yb1:7100             	ALIVE    	LEADER 	yb1:7100            
+8fd3ae6cd9e14309a329f84bc218b00b 	yb3:7100             	TIMED_OUT 	UNKNOWN 	N/A                 
+2054f502366942d2aa0a5dba5acc3df8 	yb2:7100             	TIMED_OUT 	UNKNOWN 	N/A                 
+yb-admin exit code: 0
+start yb2+yb3 issued 20:19:54.060
+ Container campus-wallet-backup-yb3-1 Starting 
+ Container campus-wallet-backup-yb2-1 Starting 
+ Container campus-wallet-backup-yb3-1 Started 
+ Container campus-wallet-backup-yb2-1 Started 
+start returned 20:19:54.794
+health OK again at 20:19:55.695
+HTTP 201: 92  | slowest 9.51s
+ two_node_transfers_committed 
+------------------------------
+                           93
+(1 row)
+
+bash: $'\E[200~{': command not found
+| slowest 0.00s
+ two_node_transfers_committed 
+------------------------------
+                           94
+(1 row)
+
+HTTP 201: 103  | slowest 9.51s
+201 responses seen by the client: 103
+ two_node_transfers_committed 
+------------------------------
+                          103
+(1 row)
+
+HTTP 201: 179  | slowest 9.51s
+201 responses seen by the client: 179
+ two_node_transfers_committed 
+------------------------------
+                          179
+(1 row)
+

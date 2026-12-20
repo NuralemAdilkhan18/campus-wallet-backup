@@ -1,0 +1,31 @@
+B6 baseline  2026-12-20 20:11:44 +0500
+ host | port | node_type 
+------+------+-----------
+ yb1  | 5433 | primary
+ yb2  | 5433 | primary
+ yb3  | 5433 | primary
+(3 rows)
+
+Master UUID                      	RPC Host/Port        	State    	Role 	Broadcast Host/Port 
+ea427c9a9fc9405095d8003c8c20eace 	yb1:7100             	ALIVE    	LEADER 	yb1:7100            
+8fd3ae6cd9e14309a329f84bc218b00b 	yb3:7100             	ALIVE    	FOLLOWER 	yb3:7100            
+2054f502366942d2aa0a5dba5acc3df8 	yb2:7100             	ALIVE    	FOLLOWER 	yb2:7100            
+Tablet Server UUID               RPC Host/Port Heartbeat delay Status   Reads/s  Writes/s Uptime   SST total size  SST uncomp size SST #files      Memory   Broadcast Host/Port 
+e97240f9ef344558ac21bed88b324baa yb1:9100 0.48s           ALIVE    2.40     0.00     2211     1.04 MB         8.75 MB         6               91.66 MB yb1:9100
+2da9ef2d475d482aba1896c1d18dd8fa yb2:9100 0.48s           ALIVE    0.00     0.33     1642     1.04 MB         8.75 MB         6               76.16 MB yb2:9100
+2152f88258b74b2db75b9c7b538d0efd yb3:9100 0.48s           ALIVE    0.00     0.00     1646     970.66 KB       8.66 MB         5               70.92 MB yb3:9100
+Tablet-UUID                      	Range                                                    	Leader-IP       	Leader-UUID
+b400a02ea8b1462ea21bd49595ca882b 	hash_split: [0x0000, 0xFFFF]                             	yb1:9100        	e97240f9ef344558ac21bed88b324baa
+Tablet-UUID                      	Range                                                    	Leader-IP       	Leader-UUID
+2d9d4ebfa4be45609444ab373e32e161 	hash_split: [0x0000, 0xFFFF]                             	yb3:9100        	2152f88258b74b2db75b9c7b538d0efd
+Tablet-UUID                      	Range                                                    	Leader-IP       	Leader-UUID
+6e9bb00ee47b490993a2d98ac536dee3 	hash_split: [0x0000, 0xFFFF]                             	yb3:9100        	2152f88258b74b2db75b9c7b538d0efd
+        run_id        | accounts | total_balance 
+----------------------+----------+---------------
+ CWFB-s23069778-RUN01 |        7 |       6200.00
+(1 row)
+
+Server UUID                      	RPC Host/Port        	Role
+e97240f9ef344558ac21bed88b324baa 	yb1:9100             	LEADER
+2152f88258b74b2db75b9c7b538d0efd 	yb3:9100             	FOLLOWER
+2da9ef2d475d482aba1896c1d18dd8fa 	yb2:9100             	FOLLOWER

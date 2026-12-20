@@ -1,0 +1,13 @@
+stop yb2 issued   20:17:13.284
+ Container campus-wallet-backup-yb2-1 Stopping 
+ Container campus-wallet-backup-yb2-1 Stopped 
+stop yb2 returned 20:17:13.907
+start yb2 issued 20:17:27.058
+ Container campus-wallet-backup-yb2-1 Starting 
+ Container campus-wallet-backup-yb2-1 Started 
+start yb2 returned 20:17:27.520
+20:17:27 3 alive
+20:17:33 3 alive
+20:17:38 3 alive
+20:17:43 3 alive
+HTTP 000: 1  HTTP 201: 32  | slowest 10.00s
