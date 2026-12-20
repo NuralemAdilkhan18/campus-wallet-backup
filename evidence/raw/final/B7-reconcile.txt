@@ -1,0 +1,25 @@
+B7 reconciliation  2026-12-20 20:25:13 +0500
+        run_id        | accounts | total_balance 
+----------------------+----------+---------------
+ CWFB-s23069778-RUN01 |        7 |       6200.00
+(1 row)
+
+ transfer_id | entries | debits | credits | net 
+-------------+---------+--------+---------+-----
+(0 rows)
+
+ transfers | distinct_keys 
+-----------+---------------
+       340 |           340
+(1 row)
+
+    status     | count 
+---------------+-------
+ RECEIPT_READY |   340
+(1 row)
+
+  status  | count 
+----------+-------
+ VERIFIED |   346
+(1 row)
+
