@@ -1,0 +1,7 @@
+Deleted original object for the recovery exercise: originals/CWFB-s23069778-RUN01/receipts/af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json
+
+aws: [ERROR]: An error occurred (404) when calling the HeadObject operation: Not Found
+{"file_id":"0539818a-6e70-48f0-b7d3-6cbd6c1a5281","status":"RESTORED","restored_key":"restored/CWFB-s23069778-RUN01/0539818a-6e70-48f0-b7d3-6cbd6c1a5281/receipt-af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json","sha256":"a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581"}
+a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581 *evidence/raw/final/B4-receipt-original.json
+a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581 *evidence/raw/final/B4-receipt-restored.json
+RECEIPT RESTORE PASSED

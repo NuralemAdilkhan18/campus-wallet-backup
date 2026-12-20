@@ -1,0 +1,27 @@
+B4 receipt  2026-12-20 20:01:37 +0500
+{"transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","run_id":"CWFB-s23069778-RUN01","idempotency_key":"pay-CWFB-s23069778-RUN01-001","from_account":"e5ebdd11-ca35-4eaf-a67e-323331390f6c","to_account":"d7892604-4d0e-4891-8e1c-96da2e359d2c","amount":"25.00","status":"RECEIPT_READY","receipt":{"file_id":"0539818a-6e70-48f0-b7d3-6cbd6c1a5281","run_id":"CWFB-s23069778-RUN01","owner_name":"wallet-service","original_name":"receipt-af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json","file_kind":"RECEIPT","transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","sha256":"a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581","size_bytes":499,"status":"BACKED_UP"}}
+{"file":{"file_id":"0539818a-6e70-48f0-b7d3-6cbd6c1a5281","run_id":"CWFB-s23069778-RUN01","owner_name":"wallet-service","original_name":"receipt-af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json","file_kind":"RECEIPT","transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","sha256":"a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581","size_bytes":499,"status":"BACKED_UP"},"backup_job":{"status":"VERIFIED","worker_id":"worker-2","attempts":1,"last_error":null}}
+a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581 *evidence/raw/final/B4-receipt-original.json
+a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581 *evidence/raw/final/B4-receipt-backup.json
+{
+  "amount": "25.00",
+  "from_account": "e5ebdd11-ca35-4eaf-a67e-323331390f6c",
+  "ledger": [
+    {
+      "account_id": "d7892604-4d0e-4891-8e1c-96da2e359d2c",
+      "amount": "25.00",
+      "direction": "CREDIT"
+    },
+    {
+      "account_id": "e5ebdd11-ca35-4eaf-a67e-323331390f6c",
+      "amount": "25.00",
+      "direction": "DEBIT"
+    }
+  ],
+  "run_id": "CWFB-s23069778-RUN01",
+  "to_account": "d7892604-4d0e-4891-8e1c-96da2e359d2c",
+  "transfer_id": "af7880c2-bff8-4fe3-a7ff-ac572bd1e37a"
+}
+2026-12-20 19:59:21        499 60060aad-8630-4d5c-9253-a79c7df1a281.json
+2026-12-20 19:53:45        499 af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json
+2026-12-20 19:53:46        499 backups/CWFB-s23069778-RUN01/0539818a-6e70-48f0-b7d3-6cbd6c1a5281/receipt-af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json

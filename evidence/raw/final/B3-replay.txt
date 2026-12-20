@@ -1,0 +1,9 @@
+{"transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","run_id":"CWFB-s23069778-RUN01","idempotency_key":"pay-CWFB-s23069778-RUN01-001","from_account":"e5ebdd11-ca35-4eaf-a67e-323331390f6c","to_account":"d7892604-4d0e-4891-8e1c-96da2e359d2c","amount":"25.00","status":"RECEIPT_READY","receipt":{"file_id":"0539818a-6e70-48f0-b7d3-6cbd6c1a5281","run_id":"CWFB-s23069778-RUN01","owner_name":"wallet-service","original_name":"receipt-af7880c2-bff8-4fe3-a7ff-ac572bd1e37a.json","file_kind":"RECEIPT","transfer_id":"af7880c2-bff8-4fe3-a7ff-ac572bd1e37a","sha256":"a75e77b7cb46eb37e17d12797fb4876cde5d6d64cd4ceff0159d6b1343027581","size_bytes":499,"status":"BACKED_UP"}}
+HTTP 200
+[{"entry_id":"ced1c48d-e8be-4c03-803f-9967641a89ba","account_id":"d7892604-4d0e-4891-8e1c-96da2e359d2c","direction":"CREDIT","amount":"25.00"},{"entry_id":"224ec826-2b72-402c-bc82-b6bf6f80f528","account_id":"e5ebdd11-ca35-4eaf-a67e-323331390f6c","direction":"DEBIT","amount":"25.00"}]
+[{"account_id":"e5ebdd11-ca35-4eaf-a67e-323331390f6c","owner_name":"Alice-CWFB-s23069778-RUN01","balance":"975.00"},{"account_id":"d7892604-4d0e-4891-8e1c-96da2e359d2c","owner_name":"Bob-CWFB-s23069778-RUN01","balance":"125.00"}]
+ transfers_with_this_key 
+-------------------------
+                       1
+(1 row)
+
