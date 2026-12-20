@@ -1,0 +1,38 @@
+B5 lease experiment  mode=kill  RUN_ID=CWFB-s23069778-RUN01  start=2026-12-20 20:07:41 +0500
+settings: WORKER_DELAY_SECONDS=10 LEASE_SECONDS=15
+20:07:42 upload: {"file_id":"c91c5d48-bd13-4273-bbf7-8d34a0df6207","sha256":"ec52b039814d53dcc0b63f35aa93743528e88a9706c07cfe7dafa1cb1c398d72","status":"UPLOADED","run_id":"CWFB-s23069778-RUN01"}
+20:07:42 job: PENDING||0|
+20:07:43 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+ Container campus-wallet-backup-backup-worker-2-1 Killing 
+ Container campus-wallet-backup-backup-worker-2-1 Killed 
+20:07:44 >>> kill backup-worker-2 (it held the lease)
+20:07:44 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:45 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:47 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:48 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:50 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:51 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:52 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:54 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:55 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:56 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:58 job: RUNNING|worker-2|1|2026-12-20 15:07:58.412517+00
+20:07:59 job: RUNNING|worker-1|2|2026-12-20 15:08:13.990429+00
+20:08:01 job: RUNNING|worker-1|2|2026-12-20 15:08:13.990429+00
+20:08:02 job: RUNNING|worker-1|2|2026-12-20 15:08:13.990429+00
+20:08:03 job: RUNNING|worker-1|2|2026-12-20 15:08:13.990429+00
+20:08:05 job: RUNNING|worker-1|2|2026-12-20 15:08:13.990429+00
+20:08:06 job: RUNNING|worker-1|2|2026-12-20 15:08:13.990429+00
+20:08:08 job: RUNNING|worker-1|2|2026-12-20 15:08:13.990429+00
+20:08:09 job: VERIFIED|worker-1|2|
+ Container campus-wallet-backup-backup-worker-2-1 Starting 
+ Container campus-wallet-backup-backup-worker-2-1 Started 
+20:08:09 >>> start backup-worker-2
+--- worker logs
+backup-worker-1-1  | 2026-12-20 15:06:41,669 INFO starting worker=worker-1 run=CWFB-s23069778-RUN01
+backup-worker-1-1  | 2026-12-20 15:08:09,224 INFO backup verified file=c91c5d48-bd13-4273-bbf7-8d34a0df6207 attempts=2
+backup-worker-2-1  | 2026-12-20 15:06:41,506 INFO starting worker=worker-2 run=CWFB-s23069778-RUN01
+backup-worker-2-1  | 2026-12-20 15:08:10,387 INFO starting worker=worker-2 run=CWFB-s23069778-RUN01
+--- final catalogue entry
+{"file":{"file_id":"c91c5d48-bd13-4273-bbf7-8d34a0df6207","run_id":"CWFB-s23069778-RUN01","owner_name":"lease-kill","original_name":"lease-kill.txt","file_kind":"UPLOAD","transfer_id":null,"sha256":"ec52b039814d53dcc0b63f35aa93743528e88a9706c07cfe7dafa1cb1c398d72","size_bytes":61,"status":"BACKED_UP"},"backup_job":{"status":"VERIFIED","worker_id":"worker-1","attempts":2,"last_error":null}}
+end=2026-12-20 20:08:13 +0500

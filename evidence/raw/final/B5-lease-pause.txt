@@ -1,0 +1,39 @@
+B5 lease experiment  mode=pause  RUN_ID=CWFB-s23069778-RUN01  start=2026-12-20 20:08:34 +0500
+settings: WORKER_DELAY_SECONDS=10 LEASE_SECONDS=15
+20:08:35 upload: {"file_id":"84b48f01-daf9-4779-978d-33d3ec42a0cb","sha256":"b38ec1217635b9a18aba4ff7eb6d07cf8366178d2781df02d19b0b9363ff5965","status":"UPLOADED","run_id":"CWFB-s23069778-RUN01"}
+20:08:35 job: PENDING||0|
+20:08:36 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+ Container campus-wallet-backup-backup-worker-1-1 Paused 
+20:08:36 >>> pause backup-worker-1 (it held the lease)
+20:08:37 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:38 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:39 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:41 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:42 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:44 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:45 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:46 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:48 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:49 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:51 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:52 job: RUNNING|worker-1|1|2026-12-20 15:08:50.825454+00
+20:08:53 job: RUNNING|worker-2|2|2026-12-20 15:09:07.554595+00
+20:08:55 job: RUNNING|worker-2|2|2026-12-20 15:09:07.554595+00
+20:08:56 job: RUNNING|worker-2|2|2026-12-20 15:09:07.554595+00
+20:08:58 job: RUNNING|worker-2|2|2026-12-20 15:09:07.554595+00
+20:08:59 job: RUNNING|worker-2|2|2026-12-20 15:09:07.554595+00
+20:09:00 job: RUNNING|worker-2|2|2026-12-20 15:09:07.554595+00
+20:09:02 job: RUNNING|worker-2|2|2026-12-20 15:09:07.554595+00
+20:09:03 job: VERIFIED|worker-2|2|
+ Container campus-wallet-backup-backup-worker-1-1 Unpaused 
+20:09:03 >>> unpause backup-worker-1
+--- worker logs
+backup-worker-1-1  | 2026-12-20 15:06:41,669 INFO starting worker=worker-1 run=CWFB-s23069778-RUN01
+backup-worker-1-1  | 2026-12-20 15:08:09,224 INFO backup verified file=c91c5d48-bd13-4273-bbf7-8d34a0df6207 attempts=2
+backup-worker-1-1  | 2026-12-20 15:09:03,925 WARNING completion ignored because another worker owns job=3424132b-c926-4893-973b-4ae4810ac761
+backup-worker-2-1  | 2026-12-20 15:06:41,506 INFO starting worker=worker-2 run=CWFB-s23069778-RUN01
+backup-worker-2-1  | 2026-12-20 15:08:10,387 INFO starting worker=worker-2 run=CWFB-s23069778-RUN01
+backup-worker-2-1  | 2026-12-20 15:09:02,781 INFO backup verified file=84b48f01-daf9-4779-978d-33d3ec42a0cb attempts=2
+--- final catalogue entry
+{"file":{"file_id":"84b48f01-daf9-4779-978d-33d3ec42a0cb","run_id":"CWFB-s23069778-RUN01","owner_name":"lease-pause","original_name":"lease-pause.txt","file_kind":"UPLOAD","transfer_id":null,"sha256":"b38ec1217635b9a18aba4ff7eb6d07cf8366178d2781df02d19b0b9363ff5965","size_bytes":62,"status":"BACKED_UP"},"backup_job":{"status":"VERIFIED","worker_id":"worker-2","attempts":2,"last_error":null}}
+end=2026-12-20 20:09:16 +0500
